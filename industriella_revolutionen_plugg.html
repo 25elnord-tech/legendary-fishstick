@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plugga Industriella Revolutionen</title>
+<style>
+body {font-family: Arial, sans-serif; margin:0; background:#f4f6fb;}
+header {background:#1e3a8a; color:white; padding:20px; text-align:center;}
+nav {background:#2563eb; padding:10px; text-align:center;}
+nav button {margin:5px; padding:10px 15px; border:none; border-radius:8px; cursor:pointer;}
+section {display:none; padding:20px; max-width:900px; margin:auto;}
+.active {display:block;}
+.card {background:white; padding:15px; border-radius:12px; margin:15px 0; box-shadow:0 4px 10px rgba(0,0,0,0.1);} 
+.quiz button {margin-top:10px;}
+footer {text-align:center; padding:15px; color:#555;}
+</style>
+</head>
+<body>
+<header>
+<h1>Industriella Revolutionen – Pluggsida</h1>
+<p>Träna inför provet med sammanfattningar och quiz</p>
+</header>
+
+<nav>
+<button onclick="show('orsaker')">1. Orsaker</button>
+<button onclick="show('jordbruk')">2. Jordbruk</button>
+<button onclick="show('arbete')">3. Livet</button>
+<button onclick="show('stad')">4. Städer</button>
+<button onclick="show('klass')">5. Klassamhälle</button>
+<button onclick="show('vinnare')">6. Vinnare</button>
+<button onclick="show('quiz')">Quiz</button>
+</nav>
+
+<section id="orsaker" class="active">
+<div class="card">
+<h2>Varför började den industriella revolutionen i Storbritannien?</h2>
+<ul>
+<li>Naturresurser: kol och järn.</li>
+<li>Stark ekonomi och handel.</li>
+<li>Tekniska uppfinningar som ångmaskinen.</li>
+<li>Transporter via floder och hamnar.</li>
+</ul>
+</div>
+</section>
+
+<section id="jordbruk">
+<div class="card">
+<h2>Skiftesreformen och inhägnader</h2>
+<ul>
+<li>Åkrar slogs ihop till större jordbruk.</li>
+<li>Privata ägare stängde in mark.</li>
+<li>Jordbruket blev effektivare.</li>
+<li>Många bönder flyttade till städerna.</li>
+</ul>
+</div>
+</section>
+
+<section id="arbete">
+<div class="card">
+<h2>Livet som fabriksarbetare</h2>
+<ul>
+<li>Långa arbetsdagar.</li>
+<li>Monotont arbete.</li>
+<li>Låg lön och få rättigheter.</li>
+<li>Farliga arbetsmiljöer.</li>
+</ul>
+</div>
+</section>
+
+<section id="stad">
+<div class="card">
+<h2>Städer och sociala problem</h2>
+<ul>
+<li>Trångboddhet.</li>
+<li>Dålig hygien och sjukdomar.</li>
+<li>Barnarbete.</li>
+<li>Familjer splittrades.</li>
+</ul>
+</div>
+</section>
+
+<section id="klass">
+<div class="card">
+<h2>Från ståndssamhälle till klassamhälle</h2>
+<ul>
+<li>Adeln förlorade makt.</li>
+<li>Borgarklassen blev rik genom industrin.</li>
+<li>Arbetarklassen växte.</li>
+</ul>
+</div>
+</section>
+
+<section id="vinnare">
+<div class="card">
+<h2>Vinnare och förlorare</h2>
+<ul>
+<li>Vinnare: fabriksägare.</li>
+<li>Förlorare: arbetare på kort sikt.</li>
+<li>Långsiktigt ökade levnadsstandarden.</li>
+<li>Globalt finns både positiva och negativa effekter.</li>
+</ul>
+</div>
+</section>
+
+<section id="quiz">
+<div class="card quiz">
+<h2>Quiz</h2>
+<p>Vad var en viktig naturresurs i Storbritannien?</p>
+<button onclick="alert('Rätt! Kol och järn var viktiga.')">Kol</button>
+<button onclick="alert('Fel, försök igen.')">Olja</button>
+
+<p>Varför flyttade många till städerna?</p>
+<button onclick="alert('Rätt! Jordbruket blev effektivare.')">Färre jobb på landet</button>
+<button onclick="alert('Fel.')">För att det var billigare</button>
+</div>
+</section>
+
+<footer>
+<p>Tips: Läs igenom alla delar och testa quizet flera gånger.</p>
+</footer>
+
+<script>
+function show(id){
+let sections=document.querySelectorAll('section');
+sections.forEach(s=>s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+}
+</script>
+</body>
+</html>
